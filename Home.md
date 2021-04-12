@@ -7,7 +7,7 @@ When hovering over a worked tile, indicate which resource is being harvested.
 
 or
 
- Highlight the appropriate improvement button
+ Highlight the appropriate improvement button.
 
 ## Fixes
 
