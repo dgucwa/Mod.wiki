@@ -2,7 +2,7 @@
 
 ## General
 
-### When deciding which improvement a pioneer should build, I don't know which resource is being harvested.
+### When deciding which improvement a pioneer should build on a worked tile, I don't know which resource is already being harvested.
 When hovering over a worked tile, indicate which resource is being harvested.
 
 or
