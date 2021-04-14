@@ -7,7 +7,10 @@ When hovering over a worked tile, indicate which resource is being harvested.
 
 or
 
- Highlight the appropriate improvement button.
+Highlight the appropriate improvement button.
+
+### When managing imports/exports, I would like a single button or checkbox that imports all demanded goods in the city.
+
 
 ## Fixes
 
